@@ -11,6 +11,7 @@
 - Java
 - Git & GitHub
 - React
+- Tailwind CSS
 - Node.js
 - Express.js
 - DSA(Basic)
